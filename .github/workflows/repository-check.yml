@@ -1,0 +1,17 @@
+name: CI Check
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  check-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check for required file
+        run: |
+          echo "Checking if required file exists..."
+          cat THIS_FILE_DOES_NOT_EXIST.txt
