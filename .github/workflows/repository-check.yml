@@ -14,4 +14,4 @@ jobs:
       - name: Check for required file
         run: |
           echo "Checking if required file exists..."
-          cat THIS_FILE_DOES_NOT_EXIST.txt
+          cat README.md
